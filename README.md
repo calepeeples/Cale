@@ -2,6 +2,10 @@
 
 A home for Cale Peeples’s personal portfolio: selected work, project stories, and experiments.
 
+## Résumé
+
+[Read résumé](resume/cale-peeples-resume.md) · [PDF](resume/cale-peeples-resume.pdf) · [Plain text](resume/cale-peeples-resume.txt)
+
 ## Current direction
 
 A concise, GitHub-inspired profile with a clear introduction and proof of work. The **Profile README** concept was selected in the initial design exploration; final design and copy are still open.
@@ -14,7 +18,7 @@ Reference: https://github.com/PetriLahdelma
 - `design/brief.md` — design decisions and next steps.
 - `content/portfolio.md` — draft content and facts to confirm.
 - `assets/` — future approved images and project screenshots.
-- `resume/` — current résumé in PDF and plain text.
+- `resume/` — current résumé in Markdown, PDF, and plain text.
 
 ## Next steps
 

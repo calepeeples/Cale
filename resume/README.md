@@ -1,5 +1,6 @@
 # Current résumé
 
+- [Markdown](cale-peeples-resume.md) — readable résumé with headings, links, and bullet points.
 - [PDF](cale-peeples-resume.pdf) — unchanged copy of Cale’s supplied résumé.
 - [Plain text](cale-peeples-resume.txt) — extracted from the same PDF, with normalized line breaks.
 
