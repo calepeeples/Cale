@@ -24,4 +24,6 @@ Reference: https://github.com/PetriLahdelma
 
 ## GitHub status
 
-This is a local repository. No GitHub remote has been created or connected yet.
+GitHub repository: https://github.com/calepeeples/Cale (private).
+
+The local repository is connected as `origin`. The initial files have not been pushed yet; command-line Git authentication is still needed.
