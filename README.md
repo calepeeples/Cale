@@ -14,6 +14,7 @@ Reference: https://github.com/PetriLahdelma
 - `design/brief.md` — design decisions and next steps.
 - `content/portfolio.md` — draft content and facts to confirm.
 - `assets/` — future approved images and project screenshots.
+- `resume/` — current résumé in PDF and plain text.
 
 ## Next steps
 
@@ -26,4 +27,4 @@ Reference: https://github.com/PetriLahdelma
 
 GitHub repository: https://github.com/calepeeples/Cale (private).
 
-The local repository is connected as `origin`. The initial files have not been pushed yet; command-line Git authentication is still needed.
+The local repository is connected as `origin` using SSH.
