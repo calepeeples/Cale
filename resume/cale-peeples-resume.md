@@ -2,7 +2,7 @@
 
 **Product Designer • Design Leader • Builder**
 
-[Website](https://www.calepeeples.com) · [LinkedIn](https://linkedin.com/in/calepeeples) · [Portfolio])https://www.figma.com/design/ooMqcNe1v72TMZwexJhE2b/Hi--I-m-Cale?node-id=0-1&t=DY7D4iS7xVkKUjNl-0) · [cale@calepeeples.com](mailto:cale@calepeeples.com) · (650) 218-3058
+[Website](https://www.calepeeples.com) · [LinkedIn](https://linkedin.com/in/calepeeples) · [Portfolio](https://www.figma.com/design/ooMqcNe1v72TMZwexJhE2b/Hi--I-m-Cale?node-id=0-1&t=DY7D4iS7xVkKUjNl-0) · [cale@calepeeples.com](mailto:cale@calepeeples.com) · (650) 218-3058
 
 ## Technology changes. People don't.
 
